@@ -25,7 +25,6 @@ friDay.WEB-DL => WEB-DL
 \.(?:[0-5]\dfps|59fps|10-bit|10bit)
 #DV或Dovi统一识别为Dovi
 (?i)(?<=[\W_])(DV|DoVi)\s+P(?:[4-9]|10)(?=[\W_])|(?<![A-Za-z])DV(?![A-Za-z]) => DoVi
-
 # 关于我转生变成史莱姆这档事
 @?{[tmdbid=82684;type=tv;s=1;e=25-48]} => {[s=2;e=EP-24]}
 @?{[tmdbid=82684;type=tv;s=1;e=49-72]} => {[s=3;e=EP-48]}
@@ -60,6 +59,7 @@ friDay.WEB-DL => WEB-DL
 # 一念永恒
 @?{[tmdbid=107371;type=tv;s=2;e=1-54]} => {[s=1;e=EP+52]}
 @?{[tmdbid=107371;type=tv;s=3;e=1-59]} => {[s=1;e=EP+106]}
+@?{[tmdbid=107371;type=tv;s=4;e=1-35]} => {[s=1;e=EP+165]}
 # 游戏王-怪兽之决斗
 @?{[tmdbid=902;type=tv;s=2;e=1-48]} => {[s=1;e=EP+49]}
 @?{[tmdbid=902;type=tv;s=3;e=1-47]} => {[s=1;e=EP+97]}
@@ -113,4 +113,9 @@ friDay.WEB-DL => WEB-DL
 # 爱书的下克上：为了成为图书管理员不择手段！
 @?{[tmdbid=91768;type=tv;s=1;e=37-48]} => {[s=2;e=EP-36]}
 # 侠岚
-@?{[tmdbid=106853;type=tv;s=7;e=157-196} => {[s=7;e=EP-156]}
+@?{[tmdbid=106853;type=tv;s=7;e=157-196]} => {[s=7;e=EP-156]}
+# 死神
+@?{[tmdbid=30984;type=tv;s=4;e=1-50]} => {[s=2;e=EP+40]}
+# 超超超超超喜欢你的100个女朋友
+@?{[tmdbid=223564;type=tv;s=2;e=1-12]} => {[s=1;e=EP+12]}
+@?{[tmdbid=223564;type=tv;s=3]} => {[s=1]}
