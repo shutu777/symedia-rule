@@ -99,4 +99,4 @@ A.Record.Of.Mortals.Journey.To.Immortality => {[tmdbid=106449;type=tv]}
 # 法证先锋
 法证先锋 => {[tmdbid=254090;type=tv]}
 Forensic Heroes => {[tmdbid=254090;type=tv]}
-Hero.2002.Director's.Cut. => {[tmdbid=79;type=moive]}
+Hero.2002.Director's.Cut. => {[tmdbid=79;type=movie]}
