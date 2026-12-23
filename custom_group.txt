@@ -223,7 +223,6 @@ AMZN
 NF
 AppleTV\+
 HMAX
-BiliBili
 Remux
 DSNP
 前伪汉化组
