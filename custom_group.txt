@@ -1,4 +1,5 @@
-# 自定义捕获组Abema
+# 自定义捕获组
+Abema
 Amazon
 AppleTV\+
 B-Global
@@ -135,7 +136,6 @@ sxales
 VARYG
 WBX
 X酱
-YingWEB
 YYQ字幕组
 爱恋字幕社
 白恋字幕组
@@ -221,11 +221,10 @@ OPFans枫雪动漫
 CR
 AMZN
 NF
-AppleTV+
+AppleTV\+
 HMAX
 BiliBili
 Remux
-NTb
 DSNP
 前伪汉化组
 华盟字幕社
