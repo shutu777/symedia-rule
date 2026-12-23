@@ -1,7 +1,6 @@
 # 自定义捕获组
 Abema
 Amazon
-AppleTV\+
 B-Global
 Baha
 Bilibili
