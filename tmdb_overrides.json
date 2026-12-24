@@ -1,1 +1,51 @@
-
+{
+  "schema_version": 1,
+  "exported_at": "2026-12-24T03:54:06Z",
+  "generator": "Symedia-StelTrix",
+  "items": [
+    {
+      "media_type": "tv",
+      "tmdb_id": 346619,
+      "title": "三体短篇集：平行之境",
+      "original_title": "三体短篇集：平行之境",
+      "poster_path": "/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
+      "overview": "《三体短篇集：平行之境》基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代中普通人的视角探求文明前路，进一步拓展国创科幻的内容边界。",
+      "release_date": "2026-12-23",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi \u0026 Fantasy"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 9706,
+          "name": "anthology"
+        },
+        {
+          "id": 14909,
+          "name": "alien invasion"
+        },
+        {
+          "id": 391009,
+          "name": "based on novel"
+        }
+      ],
+      "enabled": true
+    }
+  ]
+}
