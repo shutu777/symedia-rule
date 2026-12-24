@@ -1,8 +1,56 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-24T03:55:41Z",
+  "exported_at": "2026-12-24T04:16:14Z",
   "generator": "Symedia-StelTrix",
   "items": [
+    {
+      "media_type": "tv",
+      "tmdb_id": 80088,
+      "title": "拜见宫主大人",
+      "original_title": "拜见宫主大人",
+      "poster_path": "/kp3bURbdAOZla47OBW6qaK0hKJw.jpg",
+      "overview": "资深游戏玩家秦斩（关智斌饰）意外穿越到了自己玩了10年的《新天龙八部》的游戏世界中，从此拥有了所向披靡的强大力量。但他在穿越之初因误会成为了武林公敌。随之而来的是一连串的围剿和阴谋，面对巨大的生存压力，秦斩却感觉自己终于找到了消失已久的危机感和热血沸腾的感觉。最后秦斩与四个拥有强大本领并且忠诚于他的手下一起，克服了一个个棘手的难题。在这个过程中，秦斩也结识了徒弟李清雪以及亦敌亦友的雨晨等人，收获了久违的友情和爱情。",
+      "release_date": "2017-11-09",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 35,
+          "name": "喜剧"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 12320,
+          "name": "transmigration"
+        },
+        {
+          "id": 184656,
+          "name": "wuxia"
+        },
+        {
+          "id": 195013,
+          "name": "costume drama"
+        },
+        {
+          "id": 238719,
+          "name": "virtual world"
+        }
+      ],
+      "enabled": true
+    },
     {
       "media_type": "tv",
       "tmdb_id": 346619,
