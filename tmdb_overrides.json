@@ -1,8 +1,48 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-24T04:20:33Z",
+  "exported_at": "2026-12-24T04:26:48Z",
   "generator": "Symedia-StelTrix",
   "items": [
+    {
+      "media_type": "tv",
+      "tmdb_id": 32043,
+      "title": "小鱼儿与花无缺",
+      "original_title": "小魚兒與花無缺",
+      "poster_path": "/nM4084LwKlNHceB1t9vWMXNBMl1.jpg",
+      "overview": "江枫和移花宫的花月奴私奔，在路上诞生一对双胞胎，单恋江枫的邀月宫主杀了二人，抢走一个婴儿花无缺 。燕南天抱着另一个孩子小鱼儿 逃至恶魔岛。",
+      "release_date": "2005-08-08",
+      "original_language": "cn",
+      "genres": [
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 35,
+          "name": "喜剧"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "HK",
+          "name": "Hong Kong SAR China"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 9840,
+          "name": "romance"
+        }
+      ],
+      "enabled": true
+    },
     {
       "media_type": "tv",
       "tmdb_id": 56979,
@@ -194,6 +234,41 @@
       ],
       "production_countries": [],
       "keywords": [],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 278836,
+      "title": "圣石奇兵",
+      "original_title": "圣石奇兵",
+      "poster_path": "/vEWgWCcVHqKPj3olV0YWhnSMvp.jpg",
+      "overview": "为了拯救父母，周小火带上升级后的爆丸踏上了冒险之路。与其他5位伙伴在命运的安排下走到了一起，用手中六只强大的爆丸打败了西摩。\n\n该剧剧情承接前作《爆丸小子》，讲述原作故事完结后周毅火和龙凌音之子周小火的冒险故事。",
+      "release_date": "2009-12-01",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 10765,
+          "name": "Sci-Fi \u0026 Fantasy"
+        },
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 10762,
+          "name": "儿童"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [
+        {
+          "id": 10542,
+          "name": "based on toy"
+        }
+      ],
       "enabled": true
     },
     {
