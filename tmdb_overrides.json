@@ -1,8 +1,51 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-24T04:16:14Z",
+  "exported_at": "2026-12-24T04:20:33Z",
   "generator": "Symedia-StelTrix",
   "items": [
+    {
+      "media_type": "tv",
+      "tmdb_id": 56979,
+      "title": "倩女幽魂",
+      "original_title": "倩女幽魂",
+      "poster_path": "/llNXYYtx9J3KesAnfRFJxq7O5KE.jpg",
+      "overview": "大唐元年，天下繁盛。然而一段有关“七世怨侣”的预言，却使众人惶惶不得终日。传说魔道将凭七世怨侣的力量而得天下，人间从此化作无间地狱。玄心正宗的宗主燕赤霞（元华饰）尽展平生所学和魔君六道（罗嘉良饰）大战，魔君六道被燕赤霞杀死，留下一子七夜（聂远饰）。二十年后，一介书生宁采臣（陈晓东饰）来到有妖孽作崇的南郭镇。在入镇以前，宁采臣就接连遇见了很多离奇之事。先是被装神弄鬼的狐妖聂小倩（徐熙媛饰）吓个半死，然后又遇到一个叫人摸不着头脑的神秘少女马红叶（宣萱饰）。入镇以后，更被一个自称燕赤霞首席弟子的诸葛流云（吴京饰）苦缠。因缘际会，在冥冥中的安排下，一场凄美的人鬼情悲情上演。  由亚视著名鬼才编剧陈十三执导的古装奇幻电视剧《倩女幽魂》，根据我国经典名著聊斋的故事《聂小倩》改编。这部多地区合拍版剧集，两岸三地众星加盟，重新演绎一段至死不渝的真爱故事。",
+      "release_date": "2003-08-11",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi \u0026 Fantasy"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        },
+        {
+          "iso_3166_1": "HK",
+          "name": "Hong Kong SAR China"
+        },
+        {
+          "iso_3166_1": "TW",
+          "name": "Taiwan"
+        },
+        {
+          "iso_3166_1": "SG",
+          "name": "Singapore"
+        }
+      ],
+      "keywords": [],
+      "enabled": true
+    },
     {
       "media_type": "tv",
       "tmdb_id": 80088,
@@ -49,6 +92,108 @@
           "name": "virtual world"
         }
       ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 98034,
+      "title": "数码宝贝大冒险：重启",
+      "original_title": "デジモンアドベンチャー：",
+      "poster_path": "/fnJ9BSCRs9gUKra7zYAhRdqoJX3.jpg",
+      "overview": "2020年，网络对于如今人们的生活而言已经是不可或缺的一部分。但是，人类所不知道的是，在网络的另一面有着一个无限的世界——数码世界，以及居住在其中的数码兽……以首都圈为中心发生了大规模网络故障，乱闪的信号灯、乱码的室外屏幕……新闻上报道是网络恐怖袭击。故事的主人公是住在东京近郊高层公寓的小学五年级生八神太一。为了准备周末的夏令营而一个人留在家中，去涩谷的母亲和妹妹八神光乘上了一辆无法停止的电车。为了救母亲和妹妹，太一急忙赶往涩谷，当他前往车站月台的瞬间发生了不可思议的现象，太一去了数码世界！孩子们与搭档数码兽相遇，一同面对未知的“冒险”！",
+      "release_date": "2020-04-05",
+      "original_language": "ja",
+      "genres": [
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi \u0026 Fantasy"
+        },
+        {
+          "id": 10762,
+          "name": "儿童"
+        }
+      ],
+      "origin_country": [
+        "JP"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "JP",
+          "name": "Japan"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 1299,
+          "name": "monster"
+        },
+        {
+          "id": 12380,
+          "name": "tournament"
+        },
+        {
+          "id": 13031,
+          "name": "creature"
+        },
+        {
+          "id": 18543,
+          "name": "combat"
+        },
+        {
+          "id": 33465,
+          "name": "parallel world"
+        },
+        {
+          "id": 34152,
+          "name": "evolution"
+        },
+        {
+          "id": 161184,
+          "name": "reboot"
+        },
+        {
+          "id": 210024,
+          "name": "anime"
+        },
+        {
+          "id": 237451,
+          "name": "isekai"
+        },
+        {
+          "id": 264342,
+          "name": "proxy battle"
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 240118,
+      "title": "爆蛋晶英",
+      "original_title": "爆蛋晶英",
+      "poster_path": "/33mnwwrOXqs8XKWu9yQxvPhKjQq.jpg",
+      "overview": "星际争霸最后一战结束后，吉姆雷诺为了躲避仍然不能接受刀锋女王存在的人类骚扰，带着心爱的凯丽甘来到了临近的LOVE星球上，过着天天打蛋蛋的幸福生活。\n\n　　然而他两似乎天生命运就如此的丰(qu)富(zhe)多(kan)彩(ke)，竟然被个莫名其妙的风骚之神选中参加一个连名字都没有的赛!比赛名字想不出也就算了!连个比赛活动都这么俗气!居然是青春热血奋斗剧一直惯用剧情!收集宝物许愿望!\n\n　　我说，你丫的敢不敢再坑一点?!以上是吉姆雷诺上战场前万头草泥马奔腾而过，不过不知名的小黑人说得好，既来之则安之，且看我小吉吉怎么把你这个风骚之门打开!",
+      "release_date": "2015-02-14",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 10762,
+          "name": "儿童"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
       "enabled": true
     },
     {
