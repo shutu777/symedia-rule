@@ -100,3 +100,5 @@ A.Record.Of.Mortals.Journey.To.Immortality => {[tmdbid=106449;type=tv]}
 法证先锋 => {[tmdbid=254090;type=tv]}
 Forensic Heroes => {[tmdbid=254090;type=tv]}
 Hero.2002.Director's.Cut. => {[tmdbid=79;type=movie]}
+# 一念永恒
+一捻咏[恆恒] => {[tmdbid=107371;type=tv]}
