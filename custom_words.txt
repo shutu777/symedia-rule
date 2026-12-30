@@ -1,103 +1,104 @@
 #-----流媒体-----
-(?<=^|[\W_])Baha(?=$|[\W_]) => -Baha
-(?<=^|[\W_])KKTV(?=$|[\W_]) => -KKTV
-(?<=^|[\W_])Hami(?=$|[\W_]) => -Hami
-(?<=^|[\W_])Abema(?=$|[\W_]) => -Abema
-(?<=^|[\W_])B-Global(?=$|[\W_]) => -B-Global
-(?<=^|[\W_])MyVideo(?=$|[\W_]) => -MyVideo
-(?<=^|[\W_])MyTVSuper(?=$|[\W_]) => -MyTVSuper
-(?<=^|[\W_])Hulu(?=$|[\W_]) => -Hulu
-(?<=^|[\W_])TVING(?=$|[\W_]) => -TVING
-(?<=^|[\W_])LINETV(?=$|[\W_]) => -LINETV
-(?<=^|[\W_])Bilibili(?=$|[\W_]) => -Bilibili
-(?<=^|[\W_])IQ(?=$|[\W_]) => -IQ
-(?<=^|[\W_])Viu(?=$|[\W_]) => -Viu
-(?<=^|[\W_])CATCHPLAY(?=$|[\W_]) => -CatchPlay
-(?<=^|[\W_])playWEB(?=$|[\W_]) => -playWEB
-(?<=^|[\W_])friDay(?=$|[\W_]) => -friDay
-(?<=^|[\W_])Crunchyroll(?=$|[\W_]) => -CR
-(?<=^|[\W_])NF(?=$|[\W_]) => -Netflix
-(?<=^|[\W_])AMZN(?=$|[\W_]) => -Amazon
-(?<=^|[\W_])HMAX(?=$|[\W_]) => -MAX
-(?<=^|[\W_])MAX(?=$|[\W_]) => -MAX
-(?<=^|[\W_])ATVP(?=$|[\W_]) => -AppleTV+
-(?<=^|[\W_])DSNP(?=$|[\W_]) => -Disney+
-(?<=^|[\W_])iT(?=$|[\W_]) => -iTunes
-(?<=^|[\W_])PMSP\+(?=$|[\W_]) => -Paramount
-(?<=^|[\W_])Netflix(?=$|[\W_]) => -Netflix
-(?<=^|[\W_])Amazon(?=$|[\W_]) => -Amazon
-(?<=\W|^)AppleTV\+?(?=\W|$) => -AppleTV+
-(?<=\W|^)Disney\+?(?=\W|$) => -Disney+
-(?<=^|[\W_])iTunes(?=$|[\W_]) => -iTunes
+# 使用定宽边界断言，排除行首(^)防止误伤片名，排除横杠(-)防止产生双横杠(--)
+# 对短词/易撞词限定紧邻 WEB 流媒体上下文
+(?<=[\.\s\[])Baha(?=[\.\s\]\)]|$) => -Baha
+(?<=[\.\s\[])KKTV(?=[\.\s\]\)]|$) => -KKTV
+(?<=[\.\s\[])Hami(?=[\.\s\]\)]|$) => -Hami
+(?<=[\.\s\[])Abema(?=[\.\s\]\)]|$) => -Abema
+(?<=[\.\s\[])B-Global(?=[\.\s\]\)]|$) => -B-Global
+(?<=[\.\s\[])MyVideo(?=[\.\s\]\)]|$) => -MyVideo
+(?<=[\.\s\[])MyTVSuper(?=[\.\s\]\)]|$) => -MyTVSuper
+(?<=[\.\s\[])Hulu(?=[\.\s]+WEB) => -Hulu
+(?<=[\.\s\[])TVING(?=[\.\s\]\)]|$) => -TVING
+(?<=[\.\s\[])LINETV(?=[\.\s\]\)]|$) => -LINETV
+(?<=[\.\s\[])Bilibili(?=[\.\s]+WEB) => -Bilibili
+(?<=[\.\s\[])IQ(?=[\.\s]+WEB) => -IQ
+(?<=[\.\s\[])Viu(?=[\.\s]+WEB) => -Viu
+(?<=[\.\s\[])CATCHPLAY(?=[\.\s\]\)]|$) => -CatchPlay
+(?<=[\.\s\[])playWEB(?=[\.\s\]\)]|$) => -playWEB
+(?<=[\.\s\[])friDay(?=[\.\s\]\)]|$) => -friDay
+(?<=[\.\s\[])Crunchyroll(?=[\.\s\]\)]|$) => -CR
+(?<=[\.\s\[])NF(?=[\.\s]+WEB) => -Netflix
+(?<=[\.\s\[])AMZN(?=[\.\s]+WEB) => -Amazon
+(?<=[\.\s\[])HMAX(?=[\.\s\]\)]|$) => -MAX
+(?<=[\.\s\[])MAX(?=[\.\s]+WEB) => -MAX
+(?<=[\.\s\[])ATVP(?=[\.\s\]\)]|$) => -AppleTV+
+(?<=[\.\s\[])DSNP(?=[\.\s\]\)]|$) => -Disney+
+(?<=[\.\s\[])iT(?=[\.\s]+WEB) => -iTunes
+(?<=[\.\s\[])PMSP\+(?=[\.\s\]\)]|$) => -Paramount
+(?<=[\.\s\[])Netflix(?=[\.\s]+WEB) => -Netflix
+(?<=[\.\s\[])Amazon(?=[\.\s]+WEB) => -Amazon
+(?<=[\.\s\[])AppleTV\+?(?=[\.\s]+WEB) => -AppleTV+
+(?<=[\.\s\[])Disney\+?(?=[\.\s]+WEB) => -Disney+
+(?<=[\.\s\[])iTunes(?=[\.\s]+WEB) => -iTunes
+
 #-----杜比相关识别词-----
-(?i)DV\s*P(?:[4-9]|10)\.HDR => DoVi.HDR
-(?i)DoVi\s*P(?:[4-9]|10)\.HDR => DoVi.HDR
-(?i)HDR10\+[._\-\s]+DV => DoVi.HDR10+
-(?i)HDR10\+[._\-\s]+DoVi => DoVi.HDR10+
-(?i)HDR[._\-\s]+DV => DoVi.HDR
-(?i)HDR[._\-\s]+DoVi => DoVi.HDR
-(?i)HDR10[._\-\s]+DV => DoVi.HDR10
-(?i)HDR10[._\-\s]+DoVi => DoVi.HDR10
-(?i)HDRplus[._\-\s]+DV => DoVi.HDRplus
-(?i)HDRplus[._\-\s]+DoVi => DoVi.HDRplus
-(?i)HDR[._\-\s&]+DV|DV[._\-\s&]+HDR => DoVi.HDR
-(?i)HDR[._\-\s&]+DoVi|DoVi[._\-\s&]+HDR => DoVi.HDR
-(?i)HDR10[._\-\s&]+DV|DV[._\-\s&]+HDR10 => DoVi.HDR10
-(?i)HDR10[._\-\s&]+DoVi|DoVi[._\-\s&]+HDR10 => DoVi.HDR10
-(?i)HDR10\+[._\-\s&]+DV|DV[._\-\s&]+HDR10\+ => DoVi.HDR10+
-(?i)HDR10\+[._\-\s&]+DoVi|DoVi[._\-\s&]+HDR10\+ => DoVi.HDR10+
+# 从长到短排列，避免短规则截胡并兼容点号分隔(如 DV.P8.HDR)
+(?i)(?:DoVi|DV)[._\-\s]*P(?:[4-9]|10)[._\-\s]*HDR => DoVi.HDR
+(?i)HDR10\+[._\-\s&]+(?:DoVi|DV)|(?:DoVi|DV)[._\-\s&]+HDR10\+ => DoVi.HDR10+
+(?i)HDR10[._\-\s&]+(?:DoVi|DV)|(?:DoVi|DV)[._\-\s&]+HDR10 => DoVi.HDR10
+(?i)HDRplus[._\-\s&]+(?:DoVi|DV)|(?:DoVi|DV)[._\-\s&]+HDRplus => DoVi.HDRplus
+(?i)HDR[._\-\s&]+(?:DoVi|DV)|(?:DoVi|DV)[._\-\s&]+HDR => DoVi.HDR
 (?i)(?<![A-Za-z0-9])DV(?![A-Za-z0-9]) => DoVi
+
+#-----屏蔽与后缀清理-----
+# 统一带前后边界断言且长词在前，避免误伤 {tmdb-xxxx} 或截断 -SCDIY
 下载请访问 =>
--HiveWeb =>
--MAX@HiveWeb =>
--老K =>
--LGNB@oSpecialCN => -LGNB
--SC =>
--SCDIY =>
--WF =>
-Ftang =>
--Ocat =>
-# 电影
-Mother.*2009 => {[tmdbid=30018;type=movie]}.
-Resurrection.*2025 => {[tmdbid=878608;type=movie]}.
+(?<!tmdb)(?<!tmdbid)-MAX@HiveWeb(?=$|[\.\s\]\)_]) =>
+(?<!tmdb)(?<!tmdbid)-HiveWeb(?=$|[\.\s\]\)_]) =>
+(?<!tmdb)(?<!tmdbid)-LGNB@oSpecialCN(?=$|[\.\s\]\)_]) => -LGNB
+(?<!tmdb)(?<!tmdbid)-SCDIY(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-SC(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-WF(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-404(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-Ftang(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-Ocat(?=$|[\.\s\]\)_@]) =>
+(?<!tmdb)(?<!tmdbid)-老K(?=$|[\.\s\]\)_@]) =>
+
+#-----电影-----
+^Mother[\.\s\(\[]+2009[\)\]]? => {[tmdbid=30018;type=movie]}
+^Resurrection[\.\s\(\[]+2025[\)\]]? => {[tmdbid=878608;type=movie]}
 # 驯龙高手3 TMDB 166428
-How to Train Your Dragon.*Hidden.*World.*2019 => {[tmdbid=166428;type=movie]}.
-驯龙高手3.*隐秘的世界.* => {[tmdbid=166428;type=movie]}.
+^How[\.\s]+to[\.\s]+Train[\.\s]+Your[\.\s]+Dragon.*Hidden[\.\s]+World[\.\s\(\[]+2019[\)\]]? => {[tmdbid=166428;type=movie]}
+^驯龙高手3[：:\s\.]*隐秘的世界 => {[tmdbid=166428;type=movie]}
 # 夺宝奇兵2 TMDB 87
-Indiana Jones.*Temple.*Doom.*1984 => {[tmdbid=87;type=movie]}.
-夺宝奇兵2.* => {[tmdbid=87;type=movie]}.
+^Indiana[\.\s]+Jones.*Temple.*Doom[\.\s\(\[]+1984[\)\]]? => {[tmdbid=87;type=movie]}
+^夺宝奇兵2(?:[：:\s\.]*魔域奇兵)? => {[tmdbid=87;type=movie]}
 # Michael Schenker Temple of Rock TMDB 399253
-Michael Schenker.*Temple.*Rock.*2016 => {[tmdbid=399253;type=movie]}.
-摇滚殿堂神圣的使命.* => {[tmdbid=399253;type=movie]}.
-# 剧集
-成何体统 (2024) => {[tmdbid=256783;type=tv]}.
-成何体统 (2026) => {[tmdbid=280632;type=tv]}.
-# 国漫
-斗破苍宆 => {[tmdbid=79481;type=tv]}.
+^Michael[\.\s]+Schenker.*Temple.*Rock[\.\s\(\[]+2016[\)\]]? => {[tmdbid=399253;type=movie]}
+^摇滚殿堂神圣的使命 => {[tmdbid=399253;type=movie]}
+# 英雄 导演剪辑版
+^Hero\.2002\.Director's\.Cut\. => {[tmdbid=79;type=movie]}
+# 12回合（防止中文"回合"被误判为第12集）
+^12回合[\s\.\(（]+2009[\)）]? => {[tmdbid=17134;type=movie]}
+
+#-----剧集-----
+^成何体统[\s\.\(（]+2024[\)）]? => {[tmdbid=256783;type=tv]}
+^成何体统[\s\.\(（]+2026[\)）]? => {[tmdbid=280632;type=tv]}
+# 稚爱目击（限定剧集/2025-2026，避免误伤同名电影）
+^The\.Witness\.(?=202[56]|S\d{1,2}) => {[tmdbid=280511;type=tv]}
+# 万人之上
+^Above\.Myriads\. => {[tmdbid=325040;type=tv]}
+
+#-----国漫-----
+^斗破苍宆 => {[tmdbid=79481;type=tv]}
 # 搜神记
-Legacy.of.the.Divine => {[tmdbid=233291;type=tv]}
-# 日漫
+^Legacy[\.\s]+of[\.\s]+the[\.\s]+Divine => {[tmdbid=233291;type=tv]}
+# 绝世唐门
+(?<![A-Za-z0-9])DLDL2(?![A-Za-z0-9]) => {[tmdbid=228429;type=tv]}
+# 凡人修仙传
+^凡人修仙传[\.\s\(\[]+2020[\)\]]? => {[tmdbid=106449;type=tv]}
+^A[\.\s]+Record[\.\s]+of[\.\s]+a[\.\s]+Mortal's[\.\s]+Journey[\.\s]+to[\.\s]+Immortality[\.\s\(\[]+2020[\)\]]? => {[tmdbid=106449;type=tv]}
+^A\.Record\.Of\.Mortals\.Journey\.To\.Immortality => {[tmdbid=106449;type=tv]}
+# 一念永恒
+^一捻咏[恆恒] => {[tmdbid=107371;type=tv]}
+
+#-----日漫-----
 # 樱桃小丸子
 樱桃小丸子第二期.*?\[(\d{4})\] => {[tmdbid=57775;type=tv;s=2;e=\1]}
 Chibi Maruko-chan II.*?\[(\d+)\] => {[tmdbid=57775;type=tv;s=2;e=\1]}
 # 哆啦A梦
 哆啦A梦新番\[(\d+)\] => {[tmdbid=65733;type=tv;s=1;e=\1]}
 # 和青梅竹马之间不会有恋爱喜剧
-Osananajimi to wa Love Comedy ni Naranai => {[tmdbid=285743;type=tv;s=1]}
-Ichijouma Mankitsugurashi => {[tmdbid=295751;type=tv;s=1]}
-# 稚爱目击
-The.Witness.  => {[tmdbid=280511;type=tv]}
-# 万人之上
-Above.Myriads.  => {[tmdbid=325040;type=tv]}
-# 绝世唐门
-DLDL2 => {[tmdbid=228429;type=tv]}
-# 凡人修仙传
-凡人修仙传.2020 => {[tmdbid=106449;type=tv]}
-A Record of a Mortal's Journey to Immortality.2020 => {[tmdbid=106449;type=tv]}
-A.Record.Of.Mortals.Journey.To.Immortality => {[tmdbid=106449;type=tv]}
-# 法证先锋
-法证先锋 => {[tmdbid=254090;type=tv]}
-Forensic Heroes => {[tmdbid=254090;type=tv]}
-Hero.2002.Director's.Cut. => {[tmdbid=79;type=movie]}
-# 一念永恒
-一捻咏[恆恒] => {[tmdbid=107371;type=tv]}
+^Osananajimi[\.\s]+to[\.\s]+wa[\.\s]+Love[\.\s]+Comedy[\.\s]+ni[\.\s]+Naranai => {[tmdbid=285743;type=tv;s=1]}
+^Ichijouma[\.\s]+Mankitsugurashi => {[tmdbid=295751;type=tv;s=1]}

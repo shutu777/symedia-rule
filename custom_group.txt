@@ -97,7 +97,6 @@ U2
 DewDream
 UBits
 UBWEB
-UNTOUCHED
 VCB-Studio
 WiKi
 Xrip
@@ -124,7 +123,6 @@ DAY字幕组
 FSD字幕组
 FSD粉羽社
 GM-Team
-IMAX
 Kawaiika-Raws
 Knf
 MCE汉化组
@@ -218,12 +216,7 @@ LittleBakas!
 猫恋汉化组
 OPFans枫雪动漫
 CR
-AMZN
-NF
 AppleTV\+
-HMAX
-Remux
-DSNP
 前伪汉化组
 华盟字幕社
 黑白字幕组
