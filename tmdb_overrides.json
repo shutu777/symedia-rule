@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-31T07:37:54Z",
+  "exported_at": "2026-12-31T07:51:16Z",
   "generator": "Symedia-StelTrix",
   "items": [
     {
@@ -129,6 +129,24 @@
     },
     {
       "media_type": "tv",
+      "tmdb_id": 68677,
+      "title": "选妃记",
+      "original_title": "选妃记",
+      "poster_path": "/1AbF3Fq0RFgrMpWXYUlBeuevb7g.jpg",
+      "overview": "一个是刁蛮泼辣的民间女子，一个是温柔贤淑的富家小姐，一个是工于心计的相爷千金，太子到底选谁……\n\n太子谢中奇逃婚到济南，遇上了泼辣刁蛮的荷花，两人针锋相对成为斗气冤家。一天，中奇偶遇官家小姐杨柳，杨柳相貌竟与荷花惊人相似！一段纠葛不明的关系在三人间展开……\n\n中奇回宫，率性的荷花却也混入皇宫，并因其手艺深得皇上喜爱。岂料，当皇后闻悉荷花的身份后，竟对太子选妃一事横加阻拦，企图借此谋反的相爷也展开行动……",
+      "release_date": "2002-09-16",
+      "original_language": "zh",
+      "genres": [],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "选妃记归入国产剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
       "tmdb_id": 80088,
       "title": "拜见宫主大人",
       "original_title": "拜见宫主大人",
@@ -173,6 +191,29 @@
           "name": "virtual world"
         }
       ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 93540,
+      "title": "茶界中国",
+      "original_title": "茶界中国",
+      "poster_path": "/5qZ8aVlTyuNIfIPKItsONjR5AK6.jpg",
+      "overview": "十集大型人文纪录片《茶界中国》，讲述中国茶叶所蕴含的悠远中华文明，以及中国茶叶为全世界带来400多年的深厚影响。  　　东望江浙，西至拉萨，南到海南，北上山东，中国台湾，日本，英国，非洲肯尼亚，联合BBC团队，11个摄制组，历时3年，跨国拍摄。第一次深度走访中国茶叶的每一处原产地。正本清源，探寻茶叶最正宗的口感，力求为观众传达最正确的茶叶认知，倡导最健康的饮茶方式。  　　拍摄近百位茶人，茶农，制茶者，销售者，茶文化研究者，从全新的角度来解读茶叶，展示当下属于中国的一份文化自信。",
+      "release_date": "2017-08-04",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 99,
+          "name": "纪录片"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "茶界中国归入纪录片",
       "enabled": true
     },
     {
@@ -253,6 +294,128 @@
           "name": "proxy battle"
         }
       ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 106808,
+      "title": "野鸭子",
+      "original_title": "野鸭子",
+      "poster_path": "/kN37fNl4itlGt3Wzjw9JlxeoMQ7.jpg",
+      "overview": "二十年前，周丽琴为了出国离婚抛弃了自己刚出生的女儿。二十年后，她来大陆寻找女儿。多年未见，自己的女儿已经变成一个土里土气，满嘴粗话的乡村疯丫头，外号野鸭子。\n\n　　周丽琴承受着巨大煎熬，一心要改造女儿，但周丽琴没想到，女儿有自己的生活原则，她要周丽琴给她一个完整的家，让早已各自有家的亲生父母结婚，野鸭子的要求看似合理，却让所有人无法接受，野鸭子把两家人搅得天翻地覆，而自己更是在这场战争中伤得最深。\n\n　　最终，野麻子决定不认周丽琴，还是要一个人生活，让其他身边的人恢复平静的生活。野鸭子爱上了周丽琴的司机杨顺，野鸭子和杨顺要结婚，她要开创自己的新生活。",
+      "release_date": "2011-01-17",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        },
+        {
+          "id": 10751,
+          "name": "家庭"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "野鸭子归入国产剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 116489,
+      "title": "不老传说",
+      "original_title": "不老传说",
+      "poster_path": "/msRfYWjyimiAcyifjhhW14iz123.jpg",
+      "overview": "2005年，重案组陈警官凭借意念感知到市内有罪案即将发生，驾车飞速赶往案发现场，飞上高达几十米跨海大桥从恐怖份子枪林弹雨中救出了几十名无辜市民，连续不断爆炸中运用超能力把熊熊燃烧大巴推离危险地带，刀枪不入陈警官，勇擒罪犯，究意何许人也？",
+      "release_date": "1997-06-02",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 10759,
+          "name": "动作冒险"
+        },
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "origin_country": [
+        "SG"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "SG",
+          "name": "Singapore"
+        }
+      ],
+      "keywords": [],
+      "note": "不老传说归入东南亚剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 126764,
+      "title": "我们的纯真年代",
+      "original_title": "我们的纯真年代",
+      "poster_path": "/o5jZ6QCwAWDiB3FNqSxVbKutWgu.jpg",
+      "overview": "尤玲（左小青 饰）因为一场意外的发生而背负了无端的唾骂，她和恋人马晓健（王雨 饰）之间的感情也遭到了双方家人的强烈反对。在尤玲最需要帮助的时候，是涂阳（郭晓冬 饰）一直默默守护和陪伴着尤玲，实际上，他一直都爱慕着善良美丽的尤玲，只是选择将这份感情默默的埋藏在心底，最终，涂阳接受了家人的安排，和刘青（刘雨鑫 饰）结了婚。而尤玲也和马晓健最终走到了一起。\n\n　　一晃眼多年过去，尤玲腹中怀上了马晓健的孩子，却因为一场误会使得马晓健离开了她。坚强的尤玲生下了孩子，开始经营饭店，将生意做得风生水起。十六年后，马晓健再度回到了尤玲的身边，但这一次，他要报复这个女人。",
+      "release_date": "2016-04-20",
+      "original_language": "zh",
+      "genres": [],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "我们的纯真年代归入国产剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 128387,
+      "title": "牵牛的夏天",
+      "original_title": "牵牛的夏天",
+      "poster_path": "/xmxzg1DFV4pxghV8EZFB4NIbIMQ.jpg",
+      "release_date": "2012-05-26",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "牵牛的夏天归入国产剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 135513,
+      "title": "巡城御史鬼难缠",
+      "original_title": "巡城御史鬼难缠",
+      "poster_path": "/7KwVBRLcVCt5W59qpywUwE06ozq.jpg",
+      "overview": "桂阑珊乃南城巡城御史，他诙谐幽默，智慧过人，虽身为小官，却连破大案奇案，得罪了众人令朝中百官不可等闲视之，所以博得“鬼难缠”的别号。故事情节将悬念性与传奇性巧妙结合，丝丝入扣，引人入胜。故事人物各具特色，丰满鲜明，以深邃而细腻的笔触勾勒出一幅清代人物众生图。\n\n　　《巡城御史》故事内容主要围绕桂阑珊破解一件件大案要案展开。\n\n　　诬良为盗案，江西道赵御史由于查办湖南巡抚邹成仁一案，得罪了朝中大臣，公堂之上，事主原告突然纷纷翻供，还冒出一名妓女出面指认他索贿、招妓，赵铁面含冤被革职拿问。桂阑珊坚信赵铁面是清白的，开始调查。桂阑珊发现此案同收受银票有关，他根据银票来历，终于查清了江西官府曾汇来巨金，现已取用一空，都已流入此案有关人员腰包。桂阑珊移花接木，借审讯狼狗将三贝勒扣押，引来王爷及国舅爷等前来听证，桂阑珊借机将人证物证呈于堂上，令王爷、巴大人等不寒而栗，为了保...",
+      "release_date": "2004-10-01",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 35,
+          "name": "喜剧"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "巡城御史鬼难缠归入国产剧",
       "enabled": true
     },
     {
