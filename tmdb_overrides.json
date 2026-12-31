@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-25T05:35:14Z",
+  "exported_at": "2026-12-31T07:37:54Z",
   "generator": "Symedia-StelTrix",
   "items": [
     {
@@ -41,6 +41,47 @@
           "name": "romance"
         }
       ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 52453,
+      "title": "少年包青天",
+      "original_title": "少年包青天",
+      "poster_path": "/2RD0HTRH0seCOyj1HGD7DLxICBP.jpg",
+      "overview": "包青天已经成为后世清廉的象征，若追溯到他的青年时代，稍显生涩的包拯一心追求着真理，发掘事实真相比功名利禄重要。还在求学准备科举的包拯已是庐州著名的才子，同学中另有一名才子公孙策也是一个心高气傲的聪明人，总是想与包拯一较高下。但每次破案都是被包拯抢先一步，渐渐地被包拯的才智和胆识所折服。而误打误撞认识的凌楚楚其实背负着血海深仇，当她用计把包拯一行人带到自己从小生活的村庄，以求包拯寻找出当年父亲失踪的真相时，大家对楚楚平日的活泼好动背后故事有了更深的了解。包拯多次得罪权贵，以求真相，日后成为有名的清官在这个时候就已有迹可循。",
+      "release_date": "2000-09-04",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 9648,
+          "name": "悬疑"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 195013,
+          "name": "costume drama"
+        },
+        {
+          "id": 279862,
+          "name": "包青天"
+        },
+        {
+          "id": 281585,
+          "name": "inspirational"
+        }
+      ],
+      "note": "少年包青天归入国产剧",
       "enabled": true
     },
     {
@@ -216,6 +257,39 @@
     },
     {
       "media_type": "tv",
+      "tmdb_id": 214106,
+      "title": "党的女儿",
+      "original_title": "党的女儿",
+      "poster_path": "/svptpNfeDIPIfe0qwuhjGxt4ekm.jpg",
+      "overview": "1921年中国共产党成立后，女性党员成为引领中国妇女解放、推动中国革命进程的先锋队伍，为促进妇女自我意识觉醒起到重要作用。《党的女儿》选取百年间优秀女党员代表，通过真实记录、情景再现和年轻化语言相融合的表达方式，展现富有家国情怀、勇于担当的女性党员群像",
+      "release_date": "2021-06-28",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 18,
+          "name": "剧情"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "CN",
+          "name": "China"
+        }
+      ],
+      "keywords": [
+        {
+          "id": 316985,
+          "name": "the communist party of china"
+        }
+      ],
+      "note": "党的女儿去掉纪录片标签归入国产剧",
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
       "tmdb_id": 240118,
       "title": "爆蛋晶英",
       "original_title": "爆蛋晶英",
@@ -269,6 +343,33 @@
           "name": "based on toy"
         }
       ],
+      "enabled": true
+    },
+    {
+      "media_type": "tv",
+      "tmdb_id": 323857,
+      "title": "土豆逗严肃科普",
+      "original_title": "土豆逗严肃科普",
+      "poster_path": "/qusJAkUiV2ok0IPoTJi1AJwtJaA.jpg",
+      "overview": "《土豆逗严肃科普》是一部专为儿童打造的科普动画系列。该系列通过生动有趣的故事情节和可爱的角色形象，向孩子们介绍各种科学知识和生活常识。内容涵盖自然科学、人体奥秘、日常生活等多个领域，旨在激发孩子的好奇心和探索欲，用轻松幽默的方式解答孩子们心中的“十万个为什么”，是寓教于乐的优秀儿童科普作品。",
+      "release_date": "2022-02-23",
+      "original_language": "zh",
+      "genres": [
+        {
+          "id": 16,
+          "name": "动画"
+        },
+        {
+          "id": 10762,
+          "name": "儿童"
+        }
+      ],
+      "origin_country": [
+        "CN"
+      ],
+      "production_countries": [],
+      "keywords": [],
+      "note": "土豆逗严肃科普归入动漫儿童",
       "enabled": true
     },
     {
